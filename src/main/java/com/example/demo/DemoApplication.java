@@ -9,9 +9,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 @SpringBootApplication
 @RestController
-@ComponentScan(basePackages = {"com.example.demo", "Article", "User"})
-@EntityScan(basePackages = {"com.example.demo", "Article", "User"})
-@EnableJpaRepositories(basePackages = {"Article", "User"})
+@ComponentScan(basePackages = {"com.example.demo", "Article", "User", "Opinion"})
+@EntityScan(basePackages = {"com.example.demo", "Article", "User", "Opinion"})
+@EnableJpaRepositories(basePackages = {"Article", "User", "Opinion"})
 public class DemoApplication {
     public static void main(String[] args) {
         SpringApplication.run(DemoApplication.class, args);
